@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "target":"ES2022", "useDefineForClassFields":true, "lib":["ES2022","DOM","DOM.Iterable"], "allowImportingTsExtensions":true, "skipLibCheck":true, "module":"ESNext", "moduleResolution":"Bundler", "allowSyntheticDefaultImports":true, "esModuleInterop":true, "verbatimModuleSyntax":true, "moduleDetection":"force", "noEmit":true, "jsx":"react-jsx", "strict":true },
+  "include":["src"]
+}
